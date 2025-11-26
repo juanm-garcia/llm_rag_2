@@ -1,0 +1,17 @@
+Consigna Entrega Final 
+
+El trabajo práctico final individual de la materia trata de desarrollar y evaluar un sistema RAG sobre una base de conocimiento.
+
+Durante el desarrollo se puede utilizar la base de conocimiento provista por la cátedra (Greenpeace research) o una base propia que debe tener, al menos, 300 documentos.
+
+
+El sistema RAG debe ser evaluado usando las métricas de evaluación Correctitud, Relevancia, Fundamentación y Relevancia de la recuperación.
+
+
+Como primer paso se debe crear un conjunto de pruebas sintético con preguntas, respuestas y contexto para poder evaluar el sistema RAG. El conjunto debe tener, por lo menos, 75 preguntas.
+
+
+Después, se debe evaluar un sistema RAG inicial (como el visto en clase) para obtener el valor inicial de las métricas.
+
+
+Luego, se deben realizar una serie de experimentos en los que se modificará el sistema RAG para luego evaluarlo. Los experimentos pueden ser nuevas funcionalidades (estrategias de fragmentación, ruteo, transformaciones de consultas, ranking y filtrado durante la recuperación…) o cambios en hiperparámetros (cantidad k de documentos recuperados…). Se deben implementar, al menos, 5 nuevas funcionalidades y realizar, al menos, 25 experimentos.
